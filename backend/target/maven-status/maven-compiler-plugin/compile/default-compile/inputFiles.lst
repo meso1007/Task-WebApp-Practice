@@ -1,0 +1,14 @@
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/TaskGraphApplication.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/controller/TaskController.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/domain/Task.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/domain/TaskStatus.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/dto/CreateTaskRequest.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/dto/ErrorResponse.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/dto/TaskResponse.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/dto/UpdateTaskStatusRequest.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/exception/CycleDependencyException.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/exception/GlobalExceptionHandler.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/exception/SelfDependencyException.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/exception/TaskNotFoundException.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/repository/TaskRepository.java
+/Users/horiuchishoya/Projects/Personal/taskgraph/backend/src/main/java/com/example/taskgraph/service/TaskService.java
